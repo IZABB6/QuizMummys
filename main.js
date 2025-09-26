@@ -13,3 +13,5 @@ const QuizStart = {
 
 QuizStart.start("Multiple Choice!");
 
+console.log("help");
+
