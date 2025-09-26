@@ -15,3 +15,4 @@ QuizStart.start("Multiple Choice!");
 
 console.log("help");
 
+console.log("this sucks ");
